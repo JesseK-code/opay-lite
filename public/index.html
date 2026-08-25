@@ -10,7 +10,7 @@
         
         .app-shell { width: 100%; max-width: 412px; background: #f4f6f8; min-height: 100vh; position: relative; padding-bottom: 75px; display: flex; flex-direction: column; overflow-x: hidden; }
         
-        /* Glassmorphism Auth Screen */
+        /* Auth Screen */
         .auth-container { background: linear-gradient(180deg, #00b875 0%, #007a4d 100%); min-height: 100vh; padding: 40px 24px; color: white; display: flex; flex-direction: column; justify-content: center; }
         .auth-card { background: rgba(255, 255, 255, 0.15); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 24px; padding: 28px 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
         .auth-title { font-size: 28px; font-weight: 800; text-align: center; margin-bottom: 6px; letter-spacing: -0.5px; }
@@ -18,10 +18,11 @@
         
         .form-group { margin-bottom: 16px; }
         .form-group label { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 6px; opacity: 0.9; }
-        .form-group input { width: 100%; padding: 14px 16px; background: rgba(255, 255, 255, 0.95); border: none; border-radius: 12px; font-size: 15px; color: #111; outline: none; box-shadow: inset 0 2px 4px rgba(0,0,0,0.05); }
+        .form-group input, .form-group select { width: 100%; padding: 14px 16px; background: rgba(255, 255, 255, 0.95); border: none; border-radius: 12px; font-size: 15px; color: #111; outline: none; box-shadow: inset 0 2px 4px rgba(0,0,0,0.05); }
         
         .btn-auth { width: 100%; padding: 16px; background: #111; color: white; border: none; border-radius: 12px; font-weight: 700; font-size: 16px; cursor: pointer; margin-top: 10px; transition: opacity 0.2s; }
         .btn-auth:active { opacity: 0.8; }
+        .btn-opay { background: #00b875; color: white; }
         .toggle-link { text-align: center; font-size: 13px; font-weight: 600; margin-top: 18px; cursor: pointer; text-decoration: underline; opacity: 0.95; }
 
         /* Top Bar */
@@ -29,35 +30,34 @@
         .user-profile { display: flex; align-items: center; gap: 10px; }
         .avatar { width: 38px; height: 38px; background: linear-gradient(135deg, #00b875, #008f5a); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px; box-shadow: 0 4px 10px rgba(0,184,117,0.3); }
         .user-name { font-weight: 800; font-size: 15px; color: #111; }
+        .acc-no-badge { font-size: 11px; color: #666; font-weight: 600; margin-top: 2px; }
         .top-icons { display: flex; gap: 14px; font-size: 18px; cursor: pointer; }
 
         .container { padding: 14px 16px; }
 
-        /* Green Balance Banner */
+        /* Banners */
         .balance-banner { background: linear-gradient(135deg, #00b875 0%, #008f5a 100%); border-radius: 20px; padding: 20px; color: white; position: relative; box-shadow: 0 8px 20px rgba(0,184,117,0.3); }
         .banner-top { display: flex; align-items: center; justify-content: space-between; font-size: 13px; opacity: 0.95; font-weight: 600; }
         .eye-btn { cursor: pointer; font-size: 15px; margin-left: 6px; }
         .amount-display { font-size: 32px; font-weight: 800; margin: 12px 0 6px; letter-spacing: -0.5px; }
         .add-money-btn { position: absolute; right: 18px; bottom: 18px; background: white; color: #00b875; border: none; padding: 9px 18px; border-radius: 24px; font-weight: 800; font-size: 13px; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
-        .add-money-btn:active { transform: scale(0.96); }
 
-        /* Main Service Buttons Row */
+        /* Main Service Action Row */
         .services-row { background: white; border-radius: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 18px 8px; margin-top: 14px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
         .service-item { cursor: pointer; }
         .service-icon { width: 48px; height: 48px; background: #eefbf5; color: #00b875; border-radius: 16px; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px; font-size: 22px; }
         .service-label { font-size: 12px; font-weight: 700; color: #222; }
 
-        /* Grid Feature Boxes */
+        /* Utilities Grid */
         .grid-header { font-size: 13px; font-weight: 800; color: #444; margin: 16px 4px 8px; text-transform: uppercase; letter-spacing: 0.5px; }
         .services-grid { background: white; border-radius: 16px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px 6px; padding: 18px 8px; margin-top: 6px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
-        .grid-item { cursor: pointer; padding: 6px 0; border-radius: 10px; transition: background 0.1s; }
-        .grid-item:active { background: #f8f9fa; }
+        .grid-item { cursor: pointer; padding: 6px 0; border-radius: 10px; }
         .grid-icon { font-size: 24px; margin-bottom: 4px; display: block; }
         .grid-label { font-size: 11px; color: #333; font-weight: 600; }
 
-        /* Transaction Lists & Cards */
+        /* Lists & Custom UI Elements */
         .section-title { font-size: 14px; font-weight: 800; color: #333; margin: 18px 4px 8px; display: flex; justify-content: space-between; align-items: center; }
-        .tx-card { background: white; border-radius: 16px; padding: 12px 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
+        .tx-card { background: white; border-radius: 16px; padding: 12px 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); margin-bottom: 12px; }
         .tx-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid #f2f2f2; }
         .tx-item:last-child { border-bottom: none; }
         .tx-title { font-size: 13px; font-weight: 700; color: #222; }
@@ -66,28 +66,34 @@
         .credit { color: #00b875; }
         .debit { color: #111; }
 
-        /* Tab Content Cards */
-        .tab-view { background: white; border-radius: 16px; padding: 20px; margin-top: 14px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
-        .view-header { font-size: 18px; font-weight: 800; color: #111; margin-bottom: 12px; }
-        .card-graphic { background: linear-gradient(135deg, #111 0%, #333 100%); color: white; border-radius: 16px; padding: 22px; margin-bottom: 16px; position: relative; }
-        .card-num { font-size: 18px; font-weight: 700; letter-spacing: 2px; margin: 20px 0 10px; }
+        .profile-menu-item { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; border-bottom: 1px solid #f2f2f2; font-size: 14px; font-weight: 600; color: #333; cursor: pointer; }
+        .profile-menu-item:last-child { border-bottom: none; }
 
-        .feature-box { background: #f8f9fa; border: 1px solid #eee; border-radius: 14px; padding: 16px; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; }
-        .feature-box:active { background: #eefbf5; }
-        .feature-info h4 { font-size: 14px; font-weight: 700; color: #111; }
-        .feature-info p { font-size: 11px; color: #777; margin-top: 2px; }
-        .feature-badge { background: #eefbf5; color: #00b875; font-size: 12px; font-weight: 800; padding: 6px 12px; border-radius: 20px; }
+        /* Virtual Card */
+        .virtual-card { background: linear-gradient(135deg, #1e293b, #0f172a); border-radius: 18px; padding: 22px; color: white; position: relative; margin-bottom: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.3); }
+        .card-chip { width: 40px; height: 28px; background: #e2e8f0; border-radius: 6px; margin-bottom: 20px; }
+        .card-num { font-size: 18px; letter-spacing: 2px; font-family: monospace; margin-bottom: 16px; }
+        .card-holder { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; opacity: 0.8; }
 
         /* Bottom Fixed Navigation Bar */
-        .bottom-nav { position: fixed; bottom: 0; width: 100%; max-width: 412px; background: white; border-top: 1px solid #eaeaea; display: flex; justify-around: space-around; padding: 10px 0 8px; z-index: 100; }
+        .bottom-nav { position: fixed; bottom: 0; width: 100%; max-width: 412px; background: white; border-top: 1px solid #eaeaea; display: flex; justify-content: space-around; padding: 10px 0 8px; z-index: 100; }
         .nav-item { text-align: center; color: #888; font-size: 10px; font-weight: 700; cursor: pointer; flex: 1; }
         .nav-item.active { color: #00b875; }
         .nav-icon { font-size: 20px; display: block; margin-bottom: 2px; }
 
-        /* Full Screen Drawers & Modals */
+        /* Modals & Overlay Drawers */
         .modal-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.6); display: flex; align-items: flex-end; justify-content: center; z-index: 200; }
         .modal-content { background: white; border-top-left-radius: 24px; border-top-right-radius: 24px; padding: 24px; width: 100%; max-width: 412px; max-height: 90vh; overflow-y: auto; }
-        .modal-title { font-size: 18px; font-weight: 800; margin-bottom: 14px; color: #111; }
+        .modal-header-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+        .modal-title { font-size: 18px; font-weight: 800; color: #111; }
+        
+        .account-badge { background: #eefbf5; border: 1px dashed #00b875; border-radius: 12px; padding: 12px; margin-top: 10px; display: flex; align-items: center; gap: 10px; }
+        .account-badge-icon { background: #00b875; color: white; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; }
+        .account-badge-name { font-size: 13px; font-weight: 800; color: #007a4d; }
+        .account-badge-sub { font-size: 11px; color: #555; }
+
+        .withdraw-option-card { border: 1.5px solid #eaeaea; border-radius: 14px; padding: 14px; margin-bottom: 12px; cursor: pointer; transition: border 0.2s; display: flex; align-items: center; gap: 14px; }
+        .withdraw-option-card:hover { border-color: #00b875; background: #fafafa; }
 
         .hidden { display: none !important; }
     </style>
@@ -141,234 +147,293 @@
         <div class="top-bar">
             <div class="user-profile">
                 <div class="avatar" id="avatarLetter">E</div>
-                <div class="user-name">Hi, <span id="displayName">USER</span> 👋</div>
+                <div>
+                    <div class="user-name">Hi, <span id="displayName">USER</span> 👋</div>
+                    <div class="acc-no-badge">OPay No: <span id="displayAccNo" style="font-weight: 800; color: #00b875;">8012345678</span></div>
+                </div>
             </div>
             <div class="top-icons">
                 <span title="History" onclick="openHistoryModal()">📜</span>
                 <span title="Support" onclick="alert('OPay Customer Service: 0700-OPAY-HELP')">🎧</span>
-                <span title="Notifications" onclick="alert('Notification Center: You have no unread messages')">🔔</span>
+                <span title="Notifications" onclick="alert('No unread notifications')">🔔</span>
             </div>
         </div>
 
-        <div class="container">
+        <!-- 1. HOME TAB PAGE -->
+        <div id="tabHome" class="container tab-page">
+            <div class="balance-banner">
+                <div class="banner-top">
+                    <span>Available Balance <span class="eye-btn" onclick="toggleBalanceEye()">👁️</span></span>
+                    <span style="cursor: pointer; text-decoration: underline;" onclick="openHistoryModal()">Transaction History ></span>
+                </div>
+                <div class="amount-display" id="displayBalance">₦0.00</div>
+                <button class="add-money-btn" onclick="promptAddMoney()">+ Add Money</button>
+            </div>
+
+            <div class="services-row">
+                <div class="service-item" onclick="openTransferModal('opay')">
+                    <div class="service-icon">💚</div>
+                    <div class="service-label">To OPay</div>
+                </div>
+                <div class="service-item" onclick="openTransferModal('bank')">
+                    <div class="service-icon">🏛️</div>
+                    <div class="service-label">To Bank</div>
+                </div>
+                <div class="service-item" onclick="openWithdrawModal()">
+                    <div class="service-icon">🏧</div>
+                    <div class="service-label">Withdraw</div>
+                </div>
+            </div>
+
+            <div class="grid-header">Bill Payments & Services</div>
+            <div class="services-grid">
+                <div class="grid-item" onclick="openUtilityModal('Airtime Purchase', 'Phone Number')"><span class="grid-icon">📱</span><span class="grid-label">Airtime</span></div>
+                <div class="grid-item" onclick="openUtilityModal('Mobile Data Plan', 'Phone Number')"><span class="grid-icon">📶</span><span class="grid-label">Data</span></div>
+                <div class="grid-item" onclick="openUtilityModal('Betting Wallet Top-up', 'Betting ID')"><span class="grid-icon">⚽</span><span class="grid-label">Betting</span></div>
+                <div class="grid-item" onclick="openUtilityModal('TV Subscription', 'Decoder Smartcard')"><span class="grid-icon">📺</span><span class="grid-label">TV Sub</span></div>
+                <div class="grid-item" onclick="openUtilityModal('Electricity Meter Token', 'Meter Number')"><span class="grid-icon">💡</span><span class="grid-label">Electricity</span></div>
+                <div class="grid-item" onclick="openUtilityModal('Internet Broadband', 'Account ID')"><span class="grid-icon">🌐</span><span class="grid-label">Internet</span></div>
+                <div class="grid-item" onclick="openUtilityModal('Gift Cards', 'Recipient Email')"><span class="grid-icon">🎁</span><span class="grid-label">Gift Cards</span></div>
+                <div class="grid-item" onclick="openUtilityModal('School Fees Payment', 'Student ID')"><span class="grid-icon">🎓</span><span class="grid-label">School Fees</span></div>
+            </div>
+
+            <div class="section-title">
+                <span>Recent Activity</span>
+                <span style="font-size: 12px; color: #00b875; cursor: pointer;" onclick="openHistoryModal()">See All</span>
+            </div>
+            <div class="tx-card" id="txContainerPreview">
+                <div style="font-size: 12px; color: #888; text-align: center; padding: 10px;">No recent transactions</div>
+            </div>
+        </div>
+
+        <!-- 2. REWARDS TAB PAGE -->
+        <div id="tabRewards" class="container tab-page hidden">
+            <div class="balance-banner" style="background: linear-gradient(135deg, #ff9800, #ed6c02);">
+                <div class="banner-top"><span>Cashback & Bonus Balance</span></div>
+                <div class="amount-display" id="rewardsDisplay">₦250.00</div>
+                <button class="add-money-btn" style="color: #ed6c02;" onclick="redeemCashback()">Redeem</button>
+            </div>
             
-            <!-- TAB 1: HOME VIEW -->
-            <div id="tabHome">
-                <!-- Green Balance Banner -->
-                <div class="balance-banner">
-                    <div class="banner-top">
-                        <span>Available Balance <span class="eye-btn" onclick="toggleBalanceEye()">👁️</span></span>
-                        <span style="cursor: pointer; text-decoration: underline;" onclick="openHistoryModal()">Transaction History ></span>
+            <div class="section-title">Daily Rewards & Tasks</div>
+            <div class="tx-card">
+                <div class="tx-item">
+                    <div>
+                        <div class="tx-title">Daily Attendance Bonus</div>
+                        <div class="tx-date">Log in daily to claim ₦20 instant cashback</div>
                     </div>
-                    <div class="amount-display" id="displayBalance">₦0.00</div>
-                    <button class="add-money-btn" onclick="promptAddMoney()">+ Add Money</button>
+                    <button id="dailyClaimBtn" style="background: #00b875; color: white; border: none; padding: 8px 14px; border-radius: 12px; font-weight: 700; cursor: pointer;" onclick="claimDailyReward()">Claim ₦20</button>
                 </div>
-
-                <!-- Core Action Row -->
-                <div class="services-row">
-                    <div class="service-item" onclick="promptTransfer()">
-                        <div class="service-icon">💬</div>
-                        <div class="service-label">To OPay</div>
+                <div class="tx-item">
+                    <div>
+                        <div class="tx-title">Airtime Reward Cashback</div>
+                        <div class="tx-date">Get 3% back on any airtime purchase</div>
                     </div>
-                    <div class="service-item" onclick="openUtilityModal('To Bank Transfer', 'Bank Account Number')">
-                        <div class="service-icon">🏛️</div>
-                        <div class="service-label">To Bank</div>
-                    </div>
-                    <div class="service-item" onclick="promptWithdraw()">
-                        <div class="service-icon">🏧</div>
-                        <div class="service-label">Withdraw</div>
-                    </div>
-                </div>
-
-                <!-- Utilities Grid -->
-                <div class="grid-header">Bill Payments & Financial Services</div>
-                <div class="services-grid">
-                    <div class="grid-item" onclick="openUtilityModal('Airtime Purchase', 'Phone Number')"><span class="grid-icon">📱</span><span class="grid-label">Airtime</span></div>
-                    <div class="grid-item" onclick="openUtilityModal('Mobile Data Plan', 'Phone Number')"><span class="grid-icon">📶</span><span class="grid-label">Data</span></div>
-                    <div class="grid-item" onclick="openUtilityModal('Betting Wallet Top-up', 'Betting ID / Account')"><span class="grid-icon">⚽</span><span class="grid-label">Betting</span></div>
-                    <div class="grid-item" onclick="openUtilityModal('TV Subscription (DSTV/GOTV)', 'Decoder Smartcard No.')"><span class="grid-icon">📺</span><span class="grid-label">TV Sub</span></div>
-                    <div class="grid-item" onclick="openUtilityModal('Electricity Meter Token', 'Meter Number')"><span class="grid-icon">💡</span><span class="grid-label">Electricity</span></div>
-                    <div class="grid-item" onclick="openUtilityModal('Internet Broadband', 'Customer Account ID')"><span class="grid-icon">🌐</span><span class="grid-label">Internet</span></div>
-                    <div class="grid-item" onclick="openUtilityModal('Gift Cards', 'Recipient Email')"><span class="grid-icon">🎁</span><span class="grid-label">Gift Cards</span></div>
-                    <div class="grid-item" onclick="openUtilityModal('School Fees Payment', 'Student Portal ID')"><span class="grid-icon">🎓</span><span class="grid-label">School Fees</span></div>
-                    <div class="grid-item" onclick="openUtilityModal('Transport & Bus Tickets', 'Passenger Phone')"><span class="grid-icon">🚌</span><span class="grid-label">Transport</span></div>
-                    <div class="grid-item" onclick="openUtilityModal('Water Bill Payment', 'Water Meter ID')"><span class="grid-icon">🚰</span><span class="grid-label">Water</span></div>
-                    <div class="grid-item" onclick="openUtilityModal('Insurance Premium', 'Policy ID')"><span class="grid-icon">🛡️</span><span class="grid-label">Insurance</span></div>
-                    <div class="grid-item" onclick="openUtilityModal('Tax & Revenue', 'Taxpayer TIN Number')"><span class="grid-icon">🏛️</span><span class="grid-label">Taxes</span></div>
-                </div>
-
-                <!-- Recent Activity Preview -->
-                <div class="section-title">
-                    <span>Recent Activity</span>
-                    <span style="font-size: 12px; color: #00b875; cursor: pointer;" onclick="openHistoryModal()">See All</span>
-                </div>
-                <div class="tx-card" id="txContainerPreview">
-                    <div style="font-size: 12px; color: #888; text-align: center; padding: 10px;">No recent transactions</div>
+                    <button style="background: #eefbf5; color: #00b875; border: 1px solid #00b875; padding: 8px 14px; border-radius: 12px; font-weight: 700; cursor: pointer;" onclick="switchTab('Home')">Buy Airtime</button>
                 </div>
             </div>
 
-            <!-- TAB 2: REWARDS VIEW -->
-            <div id="tabRewards" class="hidden">
-                <div class="tab-view">
-                    <div class="view-header">OPay Rewards Center</div>
-                    
-                    <div class="feature-box" onclick="claimRewardBox('Daily Cashback Check-In', 50)">
-                        <div class="feature-info">
-                            <h4>Daily Check-In</h4>
-                            <p>Claim instant ₦50 cashback bonus</p>
-                        </div>
-                        <div class="feature-badge">Claim ₦50</div>
-                    </div>
+            <div class="section-title">Referral Cash Reward</div>
+            <div class="tx-card" style="text-align: center; padding: 18px;">
+                <p style="font-size: 13px; font-weight: 700; color: #222;">Invite friends to OPay and get ₦800 bonus per referral!</p>
+                <button class="btn-auth btn-opay" style="margin-top: 12px; padding: 12px;" onclick="alert('Referral Link Copied: https://opayweb.app/ref/8012345')">Share Invitation Link</button>
+            </div>
+        </div>
 
-                    <div class="feature-box" onclick="claimRewardBox('Spin & Win Wheel Bonus', 100)">
-                        <div class="feature-info">
-                            <h4>Spin & Win</h4>
-                            <p>Spin wheel to win up to ₦1,000</p>
-                        </div>
-                        <div class="feature-badge">Spin Now</div>
-                    </div>
+        <!-- 3. FINANCE TAB PAGE -->
+        <div id="tabFinance" class="container tab-page hidden">
+            <div class="balance-banner" style="background: linear-gradient(135deg, #2196f3, #1565c0);">
+                <div class="banner-top"><span>OWealth High Yield Savings (15% p.a.)</span></div>
+                <div class="amount-display" id="owealthDisplay">₦0.00</div>
+                <button class="add-money-btn" style="color: #1565c0;" onclick="promptOWealthSave()">+ Save Cash</button>
+            </div>
 
-                    <div class="feature-box" onclick="claimRewardBox('Weekly Quiz Bounty', 150)">
-                        <div class="feature-info">
-                            <h4>Financial Quiz</h4>
-                            <p>Answer 3 quick questions for cash</p>
-                        </div>
-                        <div class="feature-badge">Earn ₦150</div>
+            <div class="section-title">Investment & Savings Products</div>
+            <div class="tx-card">
+                <div class="tx-item" style="cursor: pointer;" onclick="promptOWealthSave()">
+                    <div>
+                        <div class="tx-title">OWealth Smart Savings</div>
+                        <div class="tx-date">Daily interest payout • Withdraw anytime</div>
                     </div>
+                    <div style="font-weight: 800; color: #2196f3;">15.0% p.a.</div>
+                </div>
+                <div class="tx-item" style="cursor: pointer;" onclick="alert('Target Savings feature active! Set up target goals on OWealth.')">
+                    <div>
+                        <div class="tx-title">Target Goal Savings</div>
+                        <div class="tx-date">Save towards rent, tuition, or business</div>
+                    </div>
+                    <div style="font-weight: 800; color: #2196f3;">18.0% p.a.</div>
+                </div>
+                <div class="tx-item" style="cursor: pointer;" onclick="alert('Fixed Deposit locks funds for higher fixed returns.')">
+                    <div>
+                        <div class="tx-title">Fixed Deposit Vault</div>
+                        <div class="tx-date">Lock funds for 30 to 365 days</div>
+                    </div>
+                    <div style="font-weight: 800; color: #2196f3;">20.0% p.a.</div>
+                </div>
+            </div>
+        </div>
 
-                    <div class="feature-box" onclick="alert('Share referral link: https://opay.ng/ref/user')">
-                        <div class="feature-info">
-                            <h4>Invite & Earn</h4>
-                            <p>Get ₦500 for every invited friend</p>
-                        </div>
-                        <div class="feature-badge">Invite</div>
+        <!-- 4. CARDS TAB PAGE -->
+        <div id="tabCards" class="container tab-page hidden">
+            <div class="section-title">Your Virtual OPay Debit Card</div>
+            <div class="virtual-card">
+                <div class="card-chip"></div>
+                <div class="card-num">4532 •••• •••• 8921</div>
+                <div style="display: flex; justify-content: space-between;">
+                    <div>
+                        <div class="card-holder">Cardholder</div>
+                        <div style="font-weight: 700;" id="cardHolderName">USER</div>
+                    </div>
+                    <div>
+                        <div class="card-holder">Expires</div>
+                        <div style="font-weight: 700;">12/28</div>
                     </div>
                 </div>
             </div>
 
-            <!-- TAB 3: FINANCE VIEW -->
-            <div id="tabFinance" class="hidden">
-                <div class="tab-view">
-                    <div class="view-header">Savings & Investment Vaults</div>
-                    
-                    <div class="feature-box" onclick="openUtilityModal('OWealth Savings Deposit', 'Amount to Lock')">
-                        <div class="feature-info">
-                            <h4>OWealth Vault</h4>
-                            <p>Earn 15.0% annual interest daily</p>
-                        </div>
-                        <div class="feature-badge">15% p.a.</div>
-                    </div>
-
-                    <div class="feature-box" onclick="openUtilityModal('Fixed Deposit Lockup', 'Duration (Months)')">
-                        <div class="feature-info">
-                            <h4>Fixed Deposit</h4>
-                            <p>Lock funds for 6-12 months higher yield</p>
-                        </div>
-                        <div class="feature-badge">18% p.a.</div>
-                    </div>
-
-                    <div class="feature-box" onclick="openUtilityModal('Target Savings Deposit', 'Goal Name')">
-                        <div class="feature-info">
-                            <h4>Target Savings</h4>
-                            <p>Save towards business, school, or house</p>
-                        </div>
-                        <div class="feature-badge">12% p.a.</div>
-                    </div>
-
-                    <div class="feature-box" onclick="openUtilityModal('SafeBox Vault Deposit', 'Lock Period')">
-                        <div class="feature-info">
-                            <h4>SafeBox Lock</h4>
-                            <p>Strict savings vault with zero withdrawal</p>
-                        </div>
-                        <div class="feature-badge">Lock Funds</div>
-                    </div>
+            <div class="tx-card">
+                <div class="tx-item" onclick="alert('Card PIN updated successfully!')">
+                    <div class="tx-title">Change Card PIN</div>
+                    <div style="color: #888;">></div>
+                </div>
+                <div class="tx-item" onclick="alert('Virtual Card status: ACTIVE')">
+                    <div class="tx-title">Freeze / Unfreeze Card</div>
+                    <div style="color: #888;">></div>
                 </div>
             </div>
+        </div>
 
-            <!-- TAB 4: CARDS VIEW -->
-            <div id="tabCards" class="hidden">
-                <div class="tab-view">
-                    <div class="view-header">Virtual Debit Card Manager</div>
-                    <div class="card-graphic">
-                        <div style="display: flex; justify-content: space-between; font-size: 14px; font-weight: 800;">
-                            <span>OPay Debit</span>
-                            <span>VISA</span>
-                        </div>
-                        <div class="card-num">4100 •••• •••• 9012</div>
-                        <div style="display: flex; justify-content: space-between; font-size: 11px; opacity: 0.8;">
-                            <span>EXPIRES: 12/28</span>
-                            <span>CVV: 882</span>
-                        </div>
-                    </div>
-                    
-                    <div class="feature-box" onclick="toggleCardStatus()">
-                        <div class="feature-info">
-                            <h4>Freeze / Unfreeze Card</h4>
-                            <p id="cardStatusDesc">Card status: Active</p>
-                        </div>
-                        <div class="feature-badge" id="cardBadge">Freeze</div>
-                    </div>
-
-                    <div class="feature-box" onclick="openUtilityModal('Card Top-up', 'Card ID')">
-                        <div class="feature-info">
-                            <h4>Fund Virtual Card</h4>
-                            <p>Add balance to your virtual Visa card</p>
-                        </div>
-                        <div class="feature-badge">Fund</div>
-                    </div>
-                </div>
+        <!-- 5. ME / PROFILE TAB PAGE -->
+        <div id="tabMe" class="container tab-page hidden">
+            <div class="tx-card" style="text-align: center; padding: 20px;">
+                <div class="avatar" id="profileAvatar" style="width: 60px; height: 60px; font-size: 24px; margin: 0 auto 12px;">E</div>
+                <h3 id="meFullName" style="font-size: 18px; color: #111;">User Name</h3>
+                <p style="font-size: 13px; color: #00b875; font-weight: 800; margin-top: 4px;">OPay Account No: <span id="meAccNo">8012345678</span></p>
+                <p id="mePhone" style="font-size: 12px; color: #777; margin-top: 2px;">08000000000</p>
             </div>
 
-            <!-- TAB 5: PROFILE VIEW -->
-            <div id="tabMe" class="hidden">
-                <div class="tab-view">
-                    <div class="view-header">Account Settings & Profile</div>
-                    
-                    <div class="feature-box">
-                        <div class="feature-info">
-                            <h4 id="profileName">Name: ---</h4>
-                            <p id="profilePhone">Phone: ---</p>
-                        </div>
-                        <div class="feature-badge">Tier 3</div>
-                    </div>
-
-                    <div class="feature-box" onclick="alert('Transaction PIN Security Status: Active')">
-                        <div class="feature-info">
-                            <h4>Security Settings</h4>
-                            <p>Manage passwords, biometric & PINs</p>
-                        </div>
-                        <div class="feature-badge">Manage</div>
-                    </div>
-
-                    <div class="feature-box" onclick="openHistoryModal()">
-                        <div class="feature-info">
-                            <h4>Full Transaction History</h4>
-                            <p>View all deposits, transfers, and bill logs</p>
-                        </div>
-                        <div class="feature-badge">View Ledger</div>
-                    </div>
-
-                    <button class="btn-auth" style="background: #ffe6e6; color: #d93025; margin-top: 10px;" onclick="logout()">Log Out Account</button>
+            <div class="section-title">Account Settings</div>
+            <div class="tx-card">
+                <div class="profile-menu-item" onclick="alert('KYC Tier: Tier 3 (Unlimited Daily Limit)')">
+                    <span>KYC Upgrade Tier</span>
+                    <span style="color: #00b875; font-weight: 800;">Tier 3 Verified ✓</span>
+                </div>
+                <div class="profile-menu-item" onclick="openHistoryModal()">
+                    <span>Full Transaction Statement</span>
+                    <span style="color: #888;">></span>
+                </div>
+                <div class="profile-menu-item" onclick="alert('OPay Customer Service Hotline: 0700-OPAY-HELP')">
+                    <span>Customer Support & Help Desk</span>
+                    <span style="color: #888;">></span>
+                </div>
+                <div class="profile-menu-item" style="color: #e53935;" onclick="logout()">
+                    <span>Sign Out / Log Out</span>
+                    <span>➔</span>
                 </div>
             </div>
-
         </div>
 
         <!-- BOTTOM TAB BAR -->
         <div class="bottom-nav">
-            <div class="nav-item active" id="navHome" onclick="switchTab('tabHome')"><span class="nav-icon">🟢</span>Home</div>
-            <div class="nav-item" id="navRewards" onclick="switchTab('tabRewards')"><span class="nav-icon">💎</span>Rewards</div>
-            <div class="nav-item" id="navFinance" onclick="switchTab('tabFinance')"><span class="nav-icon">📈</span>Finance</div>
-            <div class="nav-item" id="navCards" onclick="switchTab('tabCards')"><span class="nav-icon">💳</span>Cards</div>
-            <div class="nav-item" id="navMe" onclick="switchTab('tabMe')"><span class="nav-icon">👤</span>Me</div>
+            <div class="nav-item active" id="navHome" onclick="switchTab('Home')"><span class="nav-icon">🟢</span>Home</div>
+            <div class="nav-item" id="navRewards" onclick="switchTab('Rewards')"><span class="nav-icon">💎</span>Rewards</div>
+            <div class="nav-item" id="navFinance" onclick="switchTab('Finance')"><span class="nav-icon">📈</span>Finance</div>
+            <div class="nav-item" id="navCards" onclick="switchTab('Cards')"><span class="nav-icon">💳</span>Cards</div>
+            <div class="nav-item" id="navMe" onclick="switchTab('Me')"><span class="nav-icon">👤</span>Me</div>
         </div>
 
     </div>
 
-    <!-- UTILITY TRANSACTION MODAL -->
+    <!-- UPGRADED TRANSFER MODAL -->
+    <div id="transferModal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <div class="modal-header-nav">
+                <div class="modal-title" id="transferModalTitle">Transfer Money</div>
+                <span style="font-size: 20px; font-weight: 800; cursor: pointer;" onclick="closeTransferModal()">✕</span>
+            </div>
+
+            <div class="form-group hidden" id="bankSelectGroup">
+                <label>Select Destination Bank</label>
+                <select id="transferBankSelect">
+                    <option value="Access Bank">Access Bank</option>
+                    <option value="First Bank of Nigeria">First Bank of Nigeria</option>
+                    <option value="GTBank">Guaranty Trust Bank (GTBank)</option>
+                    <option value="Kuda Bank">Kuda Microfinance Bank</option>
+                    <option value="Moniepoint">Moniepoint MFB</option>
+                    <option value="PalmPay">PalmPay</option>
+                    <option value="UBA">United Bank for Africa (UBA)</option>
+                    <option value="Zenith Bank">Zenith Bank</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label id="transferAccountLabel">Recipient 10-Digit Account Number</label>
+                <input type="text" id="transferAccountInput" placeholder="e.g. 8012345678" oninput="verifyAccountLive()">
+            </div>
+
+            <div id="verifiedAccountBadge" class="account-badge hidden">
+                <div class="account-badge-icon">✓</div>
+                <div>
+                    <div class="account-badge-name" id="verifiedNameDisplay">VERIFIED RECIPIENT</div>
+                    <div class="account-badge-sub" id="verifiedBankDisplay">OPay Account Status: Verified</div>
+                </div>
+            </div>
+
+            <div class="form-group" style="margin-top: 14px;">
+                <label>Amount (₦)</label>
+                <input type="number" id="transferAmountInput" placeholder="0.00">
+            </div>
+
+            <div class="form-group">
+                <label>Remark / Note (Optional)</label>
+                <input type="text" id="transferRemarkInput" placeholder="What is this for?">
+            </div>
+
+            <button class="btn-auth btn-opay" onclick="executeRealTransfer()">Confirm Transfer</button>
+            <button class="btn-auth" style="background: #f0f0f0; color: #333; margin-top: 8px;" onclick="closeTransferModal()">Cancel</button>
+        </div>
+    </div>
+
+    <!-- WITHDRAWAL MODAL -->
+    <div id="withdrawModal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <div class="modal-header-nav">
+                <div class="modal-title">Withdraw Cash</div>
+                <span style="font-size: 20px; font-weight: 800; cursor: pointer;" onclick="closeWithdrawModal()">✕</span>
+            </div>
+
+            <div class="withdraw-option-card" onclick="alert('Selected Cardless ATM Cashout option')">
+                <div style="font-size: 26px;">🏧</div>
+                <div>
+                    <div style="font-size: 14px; font-weight: 800; color: #111;">ATM Cashout Code</div>
+                    <div style="font-size: 11px; color: #666;">Withdraw cash from any Bank ATM without a card</div>
+                </div>
+            </div>
+
+            <div class="withdraw-option-card" onclick="alert('Selected OPay POS Agent option')">
+                <div style="font-size: 26px;">🏪</div>
+                <div>
+                    <div style="font-size: 14px; font-weight: 800; color: #111;">Withdraw at Nearby OPay Agent</div>
+                    <div style="font-size: 11px; color: #666;">Pay cash out through registered OPay POS merchant</div>
+                </div>
+            </div>
+
+            <div class="form-group" style="margin-top: 14px;">
+                <label>Withdrawal Amount (₦)</label>
+                <input type="number" id="withdrawAmountInput" placeholder="0.00">
+            </div>
+
+            <button class="btn-auth btn-opay" onclick="executeWithdrawal()">Generate Cashout Token</button>
+        </div>
+    </div>
+
+    <!-- UTILITY MODAL -->
     <div id="utilityModal" class="modal-overlay hidden">
         <div class="modal-content">
-            <div class="modal-title" id="modalServiceTitle">Utility Payment</div>
+            <div class="modal-header-nav">
+                <div class="modal-title" id="modalServiceTitle">Utility Payment</div>
+                <span style="font-size: 20px; font-weight: 800; cursor: pointer;" onclick="closeUtilityModal()">✕</span>
+            </div>
             <div class="form-group">
                 <label id="modalInputLabel">Account / Phone / Meter Number</label>
                 <input type="text" id="modalInputTarget" placeholder="Enter recipient details">
@@ -377,16 +442,15 @@
                 <label>Amount (₦)</label>
                 <input type="number" id="modalInputAmount" placeholder="0.00">
             </div>
-            <button class="btn-auth" style="background: #00b875;" onclick="executeUtilityTransaction()">Confirm Transaction</button>
-            <button class="btn-auth" style="background: #eee; color: #333; margin-top: 8px;" onclick="closeUtilityModal()">Cancel</button>
+            <button class="btn-auth btn-opay" onclick="executeUtilityTransaction()">Pay Now</button>
         </div>
     </div>
 
-    <!-- FULL TRANSACTION HISTORY MODAL -->
+    <!-- HISTORY MODAL -->
     <div id="historyModal" class="modal-overlay hidden">
         <div class="modal-content" style="height: 80vh;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-                <div class="modal-title" style="margin: 0;">Transaction History</div>
+            <div class="modal-header-nav">
+                <div class="modal-title">Transaction History</div>
                 <span style="font-size: 20px; font-weight: 800; cursor: pointer;" onclick="closeHistoryModal()">✕</span>
             </div>
             <div class="tx-card" id="txFullContainer">
@@ -400,9 +464,12 @@
 <script>
     let userToken = '';
     let currentRawBalance = 0;
+    let cashbackBalance = 250.00;
+    let owealthBalance = 0.00;
+    let isDailyClaimed = false;
     let isBalanceHidden = false;
+    let currentTransferType = 'opay';
     let currentUtilityType = '';
-    let isCardFrozen = false;
 
     function toggleAuth(isRegister) {
         document.getElementById('loginForm').classList.toggle('hidden', isRegister);
@@ -457,10 +524,21 @@
 
         if (res.ok) {
             currentRawBalance = data.user.balance;
-            document.getElementById('displayName').textContent = data.user.name.toUpperCase();
-            document.getElementById('avatarLetter').textContent = data.user.name.charAt(0).toUpperCase();
-            document.getElementById('profileName').textContent = `Name: ${data.user.name}`;
-            document.getElementById('profilePhone').textContent = `Phone: ${data.user.phone}`;
+            const uName = data.user.name.toUpperCase();
+            
+            let accNo = data.user.phone.replace(/[^0-9]/g, '');
+            if (accNo.length > 10) accNo = accNo.slice(-10);
+
+            document.getElementById('displayName').textContent = uName;
+            document.getElementById('displayAccNo').textContent = accNo;
+            document.getElementById('meAccNo').textContent = accNo;
+            document.getElementById('cardHolderName').textContent = uName;
+            document.getElementById('meFullName').textContent = uName;
+            document.getElementById('mePhone').textContent = data.user.phone;
+            
+            const firstLetter = data.user.name.charAt(0).toUpperCase();
+            document.getElementById('avatarLetter').textContent = firstLetter;
+            document.getElementById('profileAvatar').textContent = firstLetter;
             
             updateBalanceDisplay();
 
@@ -490,6 +568,14 @@
         }
     }
 
+    function switchTab(tabName) {
+        document.querySelectorAll('.tab-page').forEach(page => page.classList.add('hidden'));
+        document.querySelectorAll('.nav-item').forEach(nav => nav.classList.remove('active'));
+
+        document.getElementById(`tab${tabName}`).classList.remove('hidden');
+        document.getElementById(`nav${tabName}`).classList.add('active');
+    }
+
     function toggleBalanceEye() {
         isBalanceHidden = !isBalanceHidden;
         updateBalanceDisplay();
@@ -504,34 +590,158 @@
         }
     }
 
-    function switchTab(tabId) {
-        ['tabHome', 'tabRewards', 'tabFinance', 'tabCards', 'tabMe'].forEach(id => {
-            document.getElementById(id).classList.add('hidden');
+    /* REWARDS TAB FUNCTIONS */
+    function claimDailyReward() {
+        if (isDailyClaimed) return alert('You have already claimed today\'s bonus!');
+        cashbackBalance += 20.00;
+        isDailyClaimed = true;
+        document.getElementById('rewardsDisplay').textContent = `₦${cashbackBalance.toFixed(2)}`;
+        const claimBtn = document.getElementById('dailyClaimBtn');
+        claimBtn.textContent = 'Claimed ✓';
+        claimBtn.style.background = '#ccc';
+        claimBtn.style.cursor = 'default';
+        alert('🎉 Claimed ₦20 Daily Attendance Bonus!');
+    }
+
+    async function redeemCashback() {
+        if (cashbackBalance <= 0) return alert('No cashback balance available to redeem.');
+        
+        const amountToRedeem = cashbackBalance;
+        const res = await fetch('/api/wallet/action', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${userToken}` },
+            body: JSON.stringify({ action: 'add', amount: amountToRedeem, label: 'Redeemed Rewards Cashback' })
         });
-        document.getElementById(tabId).classList.remove('hidden');
+        const data = await res.json();
+        
+        if (res.ok) {
+            alert(`Successfully transferred ₦${amountToRedeem.toFixed(2)} cashback into your main wallet!`);
+            cashbackBalance = 0;
+            document.getElementById('rewardsDisplay').textContent = `₦0.00`;
+            loadUserData();
+        } else {
+            alert(data.message);
+        }
+    }
 
-        ['navHome', 'navRewards', 'navFinance', 'navCards', 'navMe'].forEach(id => {
-            document.getElementById(id).classList.remove('active');
+    /* FINANCE TAB FUNCTIONS */
+    async function promptOWealthSave() {
+        const amount = prompt("Enter Amount to Transfer into OWealth Savings (₦):");
+        if (!amount || parseFloat(amount) <= 0) return;
+
+        const res = await fetch('/api/wallet/action', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${userToken}` },
+            body: JSON.stringify({ action: 'withdraw', amount, label: 'Deposit to OWealth High Yield' })
         });
+        const data = await res.json();
 
-        const navMap = {
-            'tabHome': 'navHome',
-            'tabRewards': 'navRewards',
-            'tabFinance': 'navFinance',
-            'tabCards': 'navCards',
-            'tabMe': 'navMe'
-        };
-        document.getElementById(navMap[tabId]).classList.add('active');
+        if (res.ok) {
+            owealthBalance += parseFloat(amount);
+            document.getElementById('owealthDisplay').textContent = `₦${owealthBalance.toFixed(2)}`;
+            alert(`Saved ₦${parseFloat(amount).toFixed(2)} into OWealth Savings!`);
+            loadUserData();
+        } else {
+            alert(`Failed: ${data.message}`);
+        }
     }
 
-    function openHistoryModal() {
-        document.getElementById('historyModal').classList.remove('hidden');
+    /* TRANSFER LOGIC */
+    function openTransferModal(type) {
+        currentTransferType = type;
+        document.getElementById('transferAccountInput').value = '';
+        document.getElementById('transferAmountInput').value = '';
+        document.getElementById('transferRemarkInput').value = '';
+        document.getElementById('verifiedAccountBadge').classList.add('hidden');
+
+        if (type === 'opay') {
+            document.getElementById('transferModalTitle').textContent = 'Transfer to OPay User';
+            document.getElementById('bankSelectGroup').classList.add('hidden');
+            document.getElementById('transferAccountLabel').textContent = '10-Digit OPay Account Number';
+        } else {
+            document.getElementById('transferModalTitle').textContent = 'Transfer to Other Bank';
+            document.getElementById('bankSelectGroup').classList.remove('hidden');
+            document.getElementById('transferAccountLabel').textContent = '10-Digit Bank Account Number';
+        }
+
+        document.getElementById('transferModal').classList.remove('hidden');
     }
 
-    function closeHistoryModal() {
-        document.getElementById('historyModal').classList.add('hidden');
+    function closeTransferModal() {
+        document.getElementById('transferModal').classList.add('hidden');
     }
 
+    function verifyAccountLive() {
+        const accountNum = document.getElementById('transferAccountInput').value;
+        const badge = document.getElementById('verifiedAccountBadge');
+        
+        if (accountNum.length >= 10) {
+            const bankName = currentTransferType === 'opay' ? 'OPay Microfinance Bank' : document.getElementById('transferBankSelect').value;
+            document.getElementById('verifiedNameDisplay').textContent = 'CONFIRMED ACCOUNT HOLDER ✓';
+            document.getElementById('verifiedBankDisplay').textContent = `${bankName} • ${accountNum}`;
+            badge.classList.remove('hidden');
+        } else {
+            badge.classList.add('hidden');
+        }
+    }
+
+    async function executeRealTransfer() {
+        const account = document.getElementById('transferAccountInput').value;
+        const amount = document.getElementById('transferAmountInput').value;
+        const bank = currentTransferType === 'opay' ? 'OPay Account' : document.getElementById('transferBankSelect').value;
+
+        if (!account || !amount || parseFloat(amount) <= 0) {
+            return alert('Please enter a valid account number and amount.');
+        }
+
+        const res = await fetch('/api/utility/pay', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${userToken}` },
+            body: JSON.stringify({ serviceName: `Transfer to ${bank}`, target: account, amount })
+        });
+        const data = await res.json();
+        if (res.ok) {
+            alert(`SUCCESS! ₦${parseFloat(amount).toFixed(2)} transferred to ${account} (${bank})`);
+            closeTransferModal();
+            loadUserData();
+        } else {
+            alert(`Failed: ${data.message}`);
+        }
+    }
+
+    /* WITHDRAWAL LOGIC */
+    function openWithdrawModal() {
+        document.getElementById('withdrawAmountInput').value = '';
+        document.getElementById('withdrawModal').classList.remove('hidden');
+    }
+
+    function closeWithdrawModal() {
+        document.getElementById('withdrawModal').classList.add('hidden');
+    }
+
+    async function executeWithdrawal() {
+        const amount = document.getElementById('withdrawAmountInput').value;
+        if (!amount || parseFloat(amount) <= 0) return alert('Enter valid withdrawal amount');
+
+        const code = Math.floor(100000 + Math.random() * 900000);
+
+        const res = await fetch('/api/wallet/action', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${userToken}` },
+            body: JSON.stringify({ action: 'withdraw', amount, label: `ATM Cashout Code [${code}]` })
+        });
+        const data = await res.json();
+        
+        if (res.ok) {
+            alert(`ATM CASHOUT CODE GENERATED:\n\nCode: ${code}\nAmount: ₦${parseFloat(amount).toFixed(2)}\n\nEnter this code at any ATM machine to cash out.`);
+            closeWithdrawModal();
+            loadUserData();
+        } else {
+            alert(data.message);
+        }
+    }
+
+    /* UTILITY & WALLET ACTIONS */
     function openUtilityModal(serviceName, customInputLabel = 'Account / Number') {
         currentUtilityType = serviceName;
         document.getElementById('modalServiceTitle').textContent = serviceName;
@@ -550,15 +760,12 @@
         const target = document.getElementById('modalInputTarget').value;
 
         if (!target || !amount || parseFloat(amount) <= 0) {
-            return alert('Transaction canceled: Please enter valid details and amount.');
+            return alert('Please enter valid details and amount.');
         }
 
         const res = await fetch('/api/utility/pay', {
             method: 'POST',
-            headers: { 
-                'Content-Type': 'application/json', 
-                'Authorization': `Bearer ${userToken}` 
-            },
+            headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${userToken}` },
             body: JSON.stringify({ serviceName: currentUtilityType, target, amount })
         });
         
@@ -573,83 +780,26 @@
         }
     }
 
-    async function claimRewardBox(rewardTitle, amount) {
-        const res = await fetch('/api/wallet/action', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${userToken}` },
-            body: JSON.stringify({ action: 'add', amount, label: rewardTitle })
-        });
-        if (res.ok) {
-            alert(`Success! ${rewardTitle} added +₦${amount}.00 to your wallet.`);
-            loadUserData();
-        }
-    }
-
-    function toggleCardStatus() {
-        isCardFrozen = !isCardFrozen;
-        const statusDesc = document.getElementById('cardStatusDesc');
-        const badge = document.getElementById('cardBadge');
-        if (isCardFrozen) {
-            badge.textContent = 'Unfreeze';
-            statusDesc.textContent = 'Card status: Frozen (Blocked)';
-            alert('Your Virtual Card is now frozen.');
-        } else {
-            badge.textContent = 'Freeze';
-            statusDesc.textContent = 'Card status: Active';
-            alert('Your Virtual Card is active.');
-        }
-    }
-
-    async function promptTransfer() {
-        const recipientPhone = prompt("Enter Recipient OPay Phone Number:");
-        if (!recipientPhone || recipientPhone.trim() === '') {
-            return alert("Transfer canceled: Recipient required.");
-        }
-        const amount = prompt("Enter Amount to Transfer (₦):");
-        if (!amount || parseFloat(amount) <= 0) {
-            return alert("Transfer canceled: Invalid amount.");
-        }
-
-        const res = await fetch('/api/transfer', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${userToken}` },
-            body: JSON.stringify({ recipientPhone, amount })
-        });
-        const data = await res.json();
-        alert(data.message);
-        if (res.ok) loadUserData();
-    }
-
     async function promptAddMoney() {
         const amount = prompt("Enter Amount to Add (₦):");
-        if (!amount || parseFloat(amount) <= 0) {
-            return alert("Add money canceled.");
-        }
+        if (!amount || parseFloat(amount) <= 0) return;
 
         const res = await fetch('/api/wallet/action', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${userToken}` },
-            body: JSON.stringify({ action: 'add', amount, label: 'Add Funds via Card' })
+            body: JSON.stringify({ action: 'add', amount, label: 'Add Funds via Debit Card' })
         });
         const data = await res.json();
         alert(data.message);
         if (res.ok) loadUserData();
     }
 
-    async function promptWithdraw() {
-        const amount = prompt("Enter Amount to Withdraw (₦):");
-        if (!amount || parseFloat(amount) <= 0) {
-            return alert("Withdrawal canceled.");
-        }
+    function openHistoryModal() {
+        document.getElementById('historyModal').classList.remove('hidden');
+    }
 
-        const res = await fetch('/api/wallet/action', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${userToken}` },
-            body: JSON.stringify({ action: 'withdraw', amount, label: 'ATM Cash Withdrawal' })
-        });
-        const data = await res.json();
-        alert(data.message);
-        if (res.ok) loadUserData();
+    function closeHistoryModal() {
+        document.getElementById('historyModal').classList.add('hidden');
     }
 
     function logout() {
