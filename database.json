@@ -1,0 +1,56 @@
+{
+  "123456789": {
+    "name": "OBI",
+    "accountNumber": "123456789",
+    "pin": "JOHN",
+    "balance": 4103.139999999999,
+    "history": [
+      {
+        "title": "Transfer from OBI (1234567890)",
+        "amount": 11,
+        "type": "credit",
+        "date": "Just now"
+      },
+      {
+        "title": "OWealth Interest Earned",
+        "amount": 1.4,
+        "type": "credit",
+        "date": "Today, 12:00 PM"
+      }
+    ]
+  },
+  "1234567890": {
+    "name": "OBI",
+    "accountNumber": "1234567890",
+    "pin": "OBI",
+    "balance": 4081.14,
+    "history": [
+      {
+        "title": "Transfer to OPay to 123456789",
+        "amount": 11,
+        "type": "debit",
+        "date": "Just now"
+      },
+      {
+        "title": "OWealth Interest Earned",
+        "amount": 1.4,
+        "type": "credit",
+        "date": "Today, 12:00 PM"
+      }
+    ]
+  },
+  "08068685699": {
+    "name": "Jesse",
+    "accountNumber": "08068685699",
+    "pin": "123456",
+    "balance": 4092.14,
+    "history": [
+      {
+        "title": "OWealth Interest Earned",
+        "amount": 1.4,
+        "type": "credit",
+        "date": "Today, 12:00 PM"
+      }
+    ]
+  }
+}
