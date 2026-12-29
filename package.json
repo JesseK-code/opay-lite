@@ -4,7 +4,9 @@
   "description": "OPay Backend Service",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "lint": "node --check server.js",
+    "test": "node --test"
   },
   "engines": {
     "node": "20.18.0"
