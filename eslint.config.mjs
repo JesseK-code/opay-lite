@@ -15,7 +15,9 @@ export default [
         __dirname: "readonly",
         __filename: "readonly",
         process: "readonly",
-        console: "readonly"
+        console: "readonly",
+        setTimeout: "readonly",
+        fetch: "readonly"
       }
     },
     rules: {
